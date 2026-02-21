@@ -13,7 +13,7 @@ This analysis, based on the **Rosetta Code** dataset and OpenAI's **o200k_harmon
 
 ## The Landscape of Language Efficiency
 
-We analyzed token usage across 6 major languages using normalized code samples. The **Relative Conciseness Index** compares each language's median token count against the median for that specific task across all languages.
+We analyzed token usage across 6 major languages using normalized code samples. The **Relative Conciseness Index** (shown as **Median Ratio** below) compares each language's median token count against the median for that specific task across all languages.
 
 ### Global Ranking (Lower is Better)
 
