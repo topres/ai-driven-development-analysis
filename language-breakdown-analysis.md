@@ -46,22 +46,6 @@ gantt
     C# (1.00x)          : 0, 100
 ```
 
-```mermaid
-gantt
-    title Median Relative Conciseness (Lower is Better)
-    dateFormat X
-    axisFormat %s
-    
-    section High Density
-    Python (0.657)      : 0, 657
-    JavaScript (0.691)  : 0, 691
-    F# (0.839)          : 0, 839
-    
-    section Medium/Low
-    TypeScript (1.080)  : 0, 1080
-    Rust (1.229)        : 0, 1229
-    C# (1.249)          : 0, 1249
-```
 
 ### Key Takeaway: The "Tax" of Verbosity
 Choosing a "Low Density" language like C# effectively imposes a **~30-40% tax** on your context window compared to Python or F#. For a 128k context window, this means a C# codebase hits the limit with significantly less actual *business logic* than a Python one.
